@@ -71,15 +71,8 @@ The Materials Project database changes over time. A fresh API query may not retu
 
 ## Citation
 
-The `CITATION.cff` file contains machine-readable citation metadata. Once this repository has been published to GitHub, cite the public repository URL in the paper's Code Availability statement and, if desired, as an IEEE bibliography item. **Do not submit a paper containing a placeholder repository URL.**
-
-
-
-```latex
-\section*{Code Availability}
-The source code, analysis notebooks, and supporting datasets are available at\\
-\url{https://github.com/srabanimitra/formula-level-redundancy-materials-prediction}.
-```
+The `CITATION.cff` file contains machine-readable citation metadata. 
+Zenodo DOI: \url{https://doi.org/10.5281/zenodo.25166158}
 
 ## Data provenance and licence
 
