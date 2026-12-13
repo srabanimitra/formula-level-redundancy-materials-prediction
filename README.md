@@ -52,7 +52,7 @@ notebooks/
   04_representative_sample_and_structural_audit.ipynb
 data/       frozen input datasets and data inventory
 results/    result tables, audit summaries, and run metadata
-paper/      current LaTeX source and figures
+figures/
 requirements.txt
 CITATION.cff
 API_KEY_SETUP.md
@@ -73,15 +73,13 @@ The Materials Project database changes over time. A fresh API query may not retu
 
 The `CITATION.cff` file contains machine-readable citation metadata. Once this repository has been published to GitHub, cite the public repository URL in the paper's Code Availability statement and, if desired, as an IEEE bibliography item. **Do not submit a paper containing a placeholder repository URL.**
 
-Suggested manuscript wording (replace the placeholder with the real public repository URL):
+
 
 ```latex
 \section*{Code Availability}
 The source code, analysis notebooks, and supporting datasets are available at\\
-\url{https://github.com/OWNER/REPOSITORY}.
+\url{https://github.com/srabanimitra/formula-level-redundancy-materials-prediction}.
 ```
-
-For double-blind review, follow the conference's anonymization policy; a personal GitHub account can reveal author identity.
 
 ## Data provenance and licence
 
