@@ -72,7 +72,7 @@ The Materials Project database changes over time. A fresh API query may not retu
 ## Citation
 
 The `CITATION.cff` file contains machine-readable citation metadata. 
-Zenodo DOI: \url{https://doi.org/10.5281/zenodo.25166158}
+Zenodo DOI:{https://doi.org/10.5281/zenodo.25166158}
 
 ## Data provenance and licence
 
