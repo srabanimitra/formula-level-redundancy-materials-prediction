@@ -1,0 +1,31 @@
+{
+  "snapshot_created_utc": "2026-12-10T19:14:40.306948+00:00",
+  "materials_project_database_version_observed": "2026.09.28",
+  "query_endpoint": "materials.summary.search",
+  "query_filter": "num_elements=(1,4)",
+  "query_fields": [
+    "material_id",
+    "formula_pretty",
+    "band_gap",
+    "formation_energy_per_atom"
+  ],
+  "original_chunk_size": 1000,
+  "original_num_chunks": "not specified; all available",
+  "complete_case_rule": "Exclude missing material ID, formula, band gap or formation energy",
+  "formula_key": "pymatgen Composition(formula).reduced_formula",
+  "feature_method": "matminer ElementProperty.from_preset('magpie')",
+  "sample_size": 20000,
+  "sample_seed": 42,
+  "sample_selection": "Sort complete-case population by material_id, then sample without replacement",
+  "feature_count": 132,
+  "python": "3.13.18",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "matminer": "0.10.1",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "shap": "0.54.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1"
+}

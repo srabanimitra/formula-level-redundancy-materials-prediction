@@ -1,0 +1,3 @@
+property,repeated_formula_groups,groups_with_nonzero_range,groups_with_range_above_1e-8,median_repeated_group_range,90th_percentile_repeated_group_range,maximum_repeated_group_range
+band_gap,1454,992,992,0.18415000000000026,1.4944863654657645,8.8022
+formation_energy_per_atom,1454,1454,1454,0.04322817156249997,0.42742379029166705,7.298026159999999

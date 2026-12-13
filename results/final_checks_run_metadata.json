@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "python": "3.13.18",
+  "materials_project_database_version": "2026.09.28",
+  "settings": {
+    "N_SEEDS": 3,
+    "N_CONTROL_DRAWS": 6,
+    "N_KEEP_DRAWS": 4,
+    "N_FOLDS": 5,
+    "RF_TREES": 300,
+    "XGB_TREES": 300,
+    "SHAP_SEEDS": 3,
+    "N_EXPLAIN": 200,
+    "QUICK_TEST": false
+  },
+  "query": "mp-api materials.summary.search(num_elements=(1,4), chunk_size=1000, num_chunks=3); entries kept in returned order",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "matminer": "0.10.1",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "shap": "0.54.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1"
+}

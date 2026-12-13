@@ -1,0 +1,2 @@
+entries,unique_formulas,formulas_repeated,entries_in_repeated_formulas,largest_group,groups_with_different_band_gap,groups_with_different_formation_energy,median_band_gap_range_in_group_eV,median_formation_energy_range_in_group,band_gap_std_whole_sample_eV,groups_where_all_entries_metallic,share_zero_gap_entries_percent
+3000,1953,433,1480,89,270,433,0.101,0.06,1.671,163,47.3

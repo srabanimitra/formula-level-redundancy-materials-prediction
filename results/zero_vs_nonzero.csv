@@ -1,0 +1,4 @@
+Scheme,N,Share zero-gap %,MAE all (eV),MAE zero-gap (eV),MAE non-zero (eV),R2 non-zero only
+standard split (all entries),3000,47.3,0.552,0.353,0.731,0.646
+grouped by formula (all entries),3000,47.3,0.729,0.396,1.028,0.344
+"de-duplicated, standard split",1953,51.2,0.606,0.362,0.861,0.432

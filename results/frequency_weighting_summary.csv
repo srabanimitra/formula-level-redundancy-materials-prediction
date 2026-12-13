@@ -1,0 +1,11 @@
+,,,formula_R2,formula_R2,formula_RMSE,formula_RMSE,record_R2,record_R2,record_RMSE,record_RMSE
+,,,mean,std,mean,std,mean,std,mean,std
+target,model,weighting,,,,,,,,
+band_gap,RandomForest,formula_balanced,0.616901,0.003689,0.89631,0.00432,0.59783,0.003242,0.921632,0.003718
+band_gap,RandomForest,frequency_weighted,0.617834,0.004166,0.895216,0.004885,0.598368,0.004658,0.92101,0.00535
+band_gap,XGBoost,formula_balanced,0.641788,0.005349,0.866699,0.006469,0.623208,0.003715,0.892077,0.004392
+band_gap,XGBoost,frequency_weighted,0.640172,0.002551,0.868664,0.003076,0.627799,0.003206,0.886627,0.003814
+formation_energy_per_atom,RandomForest,formula_balanced,0.856828,0.000862,0.459674,0.001383,0.852477,0.000478,0.466926,0.000757
+formation_energy_per_atom,RandomForest,frequency_weighted,0.857112,0.00101,0.459217,0.001621,0.852799,0.000707,0.466416,0.001119
+formation_energy_per_atom,XGBoost,formula_balanced,0.860763,0.002766,0.453299,0.00451,0.856526,0.002478,0.460463,0.003984
+formation_energy_per_atom,XGBoost,frequency_weighted,0.860721,0.002565,0.45337,0.004163,0.856717,0.002177,0.460159,0.003489

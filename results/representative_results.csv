@@ -1,0 +1,5 @@
+Property,Model,N all,N dedup,Duplicate rate %,R2 standard,R2 dedup,R2 random same-N,R2 grouped,Drop (standard - dedup),Net drop (random same-N - dedup)
+band_gap,RandomForest,20000,17181,14.1,0.647,0.613,0.639,0.608,0.033,0.026
+band_gap,XGBoost,20000,17181,14.1,0.659,0.639,0.653,0.624,0.019,0.013
+formation_energy_per_atom,RandomForest,20000,17181,14.1,0.879,0.879,0.879,0.878,0.001,0.0
+formation_energy_per_atom,XGBoost,20000,17181,14.1,0.881,0.883,0.884,0.883,-0.002,0.001

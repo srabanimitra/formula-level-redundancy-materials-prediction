@@ -1,0 +1,5 @@
+Property,Model,Drop standard-dedup (mean),Drop standard-dedup (std over seeds),Drop standard-grouped (mean),Drop standard-grouped (std over seeds),Net drop control-dedup (mean),Control std across draws
+band_gap,RandomForest,0.1615,0.0139,0.1591,0.0167,0.1406,0.0168
+band_gap,XGBoost,0.1572,0.0265,0.1426,0.0162,0.1281,0.0139
+formation_energy_per_atom,RandomForest,0.0175,0.0027,0.0167,0.005,-0.0014,0.0182
+formation_energy_per_atom,XGBoost,-0.0042,0.0103,-0.0028,0.0158,-0.0283,0.0186

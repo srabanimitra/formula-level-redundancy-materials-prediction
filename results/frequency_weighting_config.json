@@ -1,0 +1,31 @@
+{
+  "experiment": "Frequency-weighted versus formula-balanced learning",
+  "dataset_records": 20000,
+  "unique_formulas": 17225,
+  "features": 132,
+  "targets": [
+    "band_gap",
+    "formation_energy_per_atom"
+  ],
+  "cross_validation": "5-fold shuffled KFold",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "frequency_weight": "Formula record count normalized to mean 1",
+  "formula_balanced_weight": "One for every formula",
+  "RandomForest": {
+    "n_estimators": 100
+  },
+  "XGBoost": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "tree_method": "hist"
+  },
+  "evaluation": [
+    "Formula-level mean-target metrics",
+    "Original record-level metrics"
+  ]
+}

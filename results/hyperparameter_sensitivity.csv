@@ -1,0 +1,6 @@
+Model,Setting,R2 standard,R2 de-duplicated,Drop
+XGBoost,{'max_depth': 4},0.694,0.532,0.163
+XGBoost,{'max_depth': 6},0.685,0.533,0.152
+XGBoost,{'max_depth': 8},0.667,0.513,0.154
+RandomForest,{'n_estimators': 100},0.689,0.52,0.168
+RandomForest,{'n_estimators': 300},0.688,0.529,0.159

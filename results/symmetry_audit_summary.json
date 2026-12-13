@@ -1,0 +1,11 @@
+{
+  "requested_records": 4229,
+  "matched_ids": 4229,
+  "formula_matches": 4229,
+  "formula_mismatches": 0,
+  "records_with_symmetry": 4229,
+  "repeated_formula_groups": 1454,
+  "groups_multiple_spacegroups": 1204,
+  "groups_multiple_crystal_systems": 960,
+  "groups_multiple_point_groups": 1108
+}

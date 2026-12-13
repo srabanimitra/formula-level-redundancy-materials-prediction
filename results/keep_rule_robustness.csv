@@ -1,0 +1,7 @@
+Property,Rule,N,Draws,R2 mean,R2 std across draws
+band_gap,keep first,1953,1,0.529,
+band_gap,keep a random entry,1953,4,0.5361,0.0096
+band_gap,average of the group,1953,1,0.5408,
+formation_energy_per_atom,keep first,1953,1,0.7893,
+formation_energy_per_atom,keep a random entry,1953,4,0.7673,0.0316
+formation_energy_per_atom,average of the group,1953,1,0.7936,

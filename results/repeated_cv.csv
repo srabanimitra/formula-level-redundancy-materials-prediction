@@ -1,0 +1,17 @@
+Property,Model,Scheme,N,Repeats,R2 mean,R2 std across repeats,RMSE mean,RMSE std across repeats
+band_gap,RandomForest,standard,3000,3,0.6894,0.0065,0.9292,0.0096
+band_gap,RandomForest,de-duplicated (keep first),1953,3,0.5279,0.0073,0.9901,0.0059
+band_gap,RandomForest,grouped by formula,3000,3,0.5303,0.0131,1.1355,0.0157
+band_gap,RandomForest,random same-N control (one value per draw),1953,6,0.6686,0.0168,0.9583,0.0205
+band_gap,XGBoost,standard,3000,3,0.6859,0.0075,0.9345,0.0107
+band_gap,XGBoost,de-duplicated (keep first),1953,3,0.5287,0.0191,0.9883,0.0181
+band_gap,XGBoost,grouped by formula,3000,3,0.5433,0.0236,1.1184,0.0315
+band_gap,XGBoost,random same-N control (one value per draw),1953,6,0.6568,0.0139,0.9746,0.0188
+formation_energy_per_atom,RandomForest,standard,3000,3,0.8085,0.0007,0.5447,0.002
+formation_energy_per_atom,RandomForest,de-duplicated (keep first),1953,3,0.791,0.0024,0.5271,0.002
+formation_energy_per_atom,RandomForest,grouped by formula,3000,3,0.7918,0.0047,0.5639,0.0048
+formation_energy_per_atom,RandomForest,random same-N control (one value per draw),1953,6,0.7896,0.0182,0.5734,0.0284
+formation_energy_per_atom,XGBoost,standard,3000,3,0.7952,0.0081,0.5631,0.0124
+formation_energy_per_atom,XGBoost,de-duplicated (keep first),1953,3,0.7994,0.0059,0.5158,0.0088
+formation_energy_per_atom,XGBoost,grouped by formula,3000,3,0.798,0.0085,0.5551,0.0099
+formation_energy_per_atom,XGBoost,random same-N control (one value per draw),1953,6,0.771,0.0186,0.5976,0.0297
