@@ -1,0 +1,19 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*api_key*
+*token*
+
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local experiment outputs (retain curated files under results/)
+runs/
+outputs/
+final_checks_outputs/
+REVISED_IEEE_DATA_V1/

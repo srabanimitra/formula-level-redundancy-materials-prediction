@@ -1,0 +1,12 @@
+# Versions recorded in final_checks_outputs/run_metadata.json (Python 3.13.18).
+mp-api==0.47.2
+pymatgen==2026.10.24
+matminer==0.10.1
+scikit-learn==1.6.1
+xgboost==3.4.1
+shap==0.54.1
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.18.1
+matplotlib
+tqdm
